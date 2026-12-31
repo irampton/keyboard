@@ -1,0 +1,29 @@
+part P_74AHCT125S14_13 {
+    info: {
+        partNumber: "74AHCT125S14-13",
+        manufacture: "DIODES(美台)",
+        footprint: "./P_74AHCT125S14_13.kicad_mod",
+        package: "SO-14_L8.7-W3.9-P1.27-LS6.0-BL",
+        symbol: "./P_74AHCT125S14_13.kicad_sym",
+        model: "./SO-14_L8.9-W3.9-H1.5-P1.27-LS6.0-BL.step",
+        LCSC: "C842299",
+        designatorPrefix: "U",
+    }
+
+    pins: [
+        P_1OE:1,
+        P_1A:2,
+        P_1Y:3,
+        P_2OE:4,
+        P_2A:5,
+        P_2Y:6,
+        GND:7,
+        P_3Y:8,
+        P_3A:9,
+        P_3OE:10,
+        P_4Y:11,
+        P_4A:12,
+        P_4OE:13,
+        VCC:14,
+    ]
+}

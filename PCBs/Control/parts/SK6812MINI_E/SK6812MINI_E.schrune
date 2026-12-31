@@ -1,0 +1,19 @@
+part SK6812MINI_E {
+    info: {
+        partNumber: "SK6812MINI-E",
+        manufacture: "OPSCO(欧思科)",
+        footprint: "./SK6812MINI_E.kicad_mod",
+        package: "LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E",
+        symbol: "./SK6812MINI_E.kicad_sym",
+        model: "./LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step",
+        LCSC: "C5149201",
+        designatorPrefix: "LED",
+    }
+
+    pins: [
+        GND:1,
+        DIN:2,
+        VDD:3,
+        DOUT:4,
+    ]
+}

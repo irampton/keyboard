@@ -1,0 +1,278 @@
+(kicad_sch (version 20260306) (generator "Schrune") (generator_version "10.0")
+  (uuid 996f6cbd-f68c-3941-cc68-3cb6a799bd15)
+  (paper "A1")
+  (lib_symbols
+    (symbol "CPG151101S11-2_C49352235"
+        (in_bom yes)
+        (on_board yes)
+        (property
+          "Reference"
+          "U"
+          (id 0)
+          (at 0 5.08 0)
+          (hide yes) (effects (font (size 1.27 1.27) ) )
+        )
+        (property
+          "Value"
+          "CPG151101S11-2_C49352235"
+          (id 1)
+          (at 0 -5.08 0)
+          (hide yes) (effects (font (size 1.27 1.27) ) )
+        )
+        (property
+          "Footprint"
+          "Schrune:TH_L10.9-W5.9-CPG151101S11-2"
+          (id 2)
+          (at 0 -7.62 0)
+          (hide yes) (effects (font (size 1.27 1.27) ))
+        )
+        (property
+          "Datasheet"
+          "https://www.lcsc.com/datasheet/C49352235.pdf"
+          (id 3)
+          (at 0 -10.16 0)
+          (hide yes) (effects (font (size 1.27 1.27) ))
+        )
+        (property
+          "Manufacturer"
+          "HanElectricity(瀚源)"
+          (id 4)
+          (at 0 -12.70 0)
+          (hide yes) (effects (font (size 1.27 1.27) ))
+        )
+        (property
+          "MPN"
+          "CPG151101S11-2"
+          (id 5)
+          (at 0 -15.24 0)
+          (hide yes) (effects (font (size 1.27 1.27) ))
+        )
+        (property
+          "LCSC Part"
+          "C49352235"
+          (id 6)
+          (at 0 -17.78 0)
+          (hide yes) (effects (font (size 1.27 1.27) ))
+        )
+        (symbol "CPG151101S11-2_C49352235_0_1"
+          (rectangle
+            (start -2.54 2.54)
+            (end 2.54 -2.54)
+            (stroke (width 0) (type default))
+            (fill (type background))
+          )
+          (circle
+            (center -1.27 1.27)
+            (radius 0.38)
+            (stroke (width 0) (type default))
+            (fill (type none))
+          )
+          (pin passive line
+            (at -5.08 -0.00 0)
+            (length 2.54)
+            (name "1" (effects (font (size 1.27 1.27))))
+            (number "1" (effects (font (size 1.27 1.27))))
+          )
+          (pin passive line
+            (at 5.08 -0.00 180)
+            (length 2.54)
+            (name "2" (effects (font (size 1.27 1.27))))
+            (number "2" (effects (font (size 1.27 1.27))))
+          )
+        )
+      )
+    (symbol "SK6812MINI-E_C5149201"
+        (in_bom yes)
+        (on_board yes)
+        (property
+          "Reference"
+          "LED"
+          (id 0)
+          (at 0 6.35 0)
+          (hide yes) (effects (font (size 1.27 1.27) ) )
+        )
+        (property
+          "Value"
+          "SK6812MINI-E_C5149201"
+          (id 1)
+          (at 0 -6.35 0)
+          (hide yes) (effects (font (size 1.27 1.27) ) )
+        )
+        (property
+          "Footprint"
+          "Schrune:LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E"
+          (id 2)
+          (at 0 -8.89 0)
+          (hide yes) (effects (font (size 1.27 1.27) ))
+        )
+        (property
+          "Datasheet"
+          "https://www.lcsc.com/datasheet/C5149201.pdf"
+          (id 3)
+          (at 0 -11.43 0)
+          (hide yes) (effects (font (size 1.27 1.27) ))
+        )
+        (property
+          "Manufacturer"
+          "OPSCO(欧思科)"
+          (id 4)
+          (at 0 -13.97 0)
+          (hide yes) (effects (font (size 1.27 1.27) ))
+        )
+        (property
+          "MPN"
+          "SK6812MINI-E"
+          (id 5)
+          (at 0 -16.51 0)
+          (hide yes) (effects (font (size 1.27 1.27) ))
+        )
+        (property
+          "LCSC Part"
+          "C5149201"
+          (id 6)
+          (at 0 -19.05 0)
+          (hide yes) (effects (font (size 1.27 1.27) ))
+        )
+        (property
+          "ki_keywords"
+          "Light Emitting Diodes (LED)"
+          (id 8)
+          (at 0 -21.59 0)
+          (hide yes) (effects (font (size 1.27 1.27) ))
+        )
+        (symbol "SK6812MINI-E_C5149201_0_1"
+          (rectangle
+            (start -7.62 3.81)
+            (end 7.62 -3.81)
+            (stroke (width 0) (type default))
+            (fill (type background))
+          )
+          (pin passive line
+            (at 10.16 -1.27 180)
+            (length 2.54)
+            (name "VDD" (effects (font (size 1.27 1.27))))
+            (number "3" (effects (font (size 1.27 1.27))))
+          )
+          (pin passive line
+            (at 10.16 1.27 180)
+            (length 2.54)
+            (name "DOUT" (effects (font (size 1.27 1.27))))
+            (number "4" (effects (font (size 1.27 1.27))))
+          )
+          (pin passive line
+            (at -10.16 1.27 0)
+            (length 2.54)
+            (name "GND" (effects (font (size 1.27 1.27))))
+            (number "1" (effects (font (size 1.27 1.27))))
+          )
+          (pin passive line
+            (at -10.16 -1.27 0)
+            (length 2.54)
+            (name "DIN" (effects (font (size 1.27 1.27))))
+            (number "2" (effects (font (size 1.27 1.27))))
+          )
+        )
+      )
+  )
+  (symbol (lib_id "CPG151101S11-2_C49352235") (at 76.20 101.60 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid eac75fbb-48e8-f3aa-64b9-30141c3aec5c)
+    (property "Reference" "U32" (at 76.20 96.52 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "CPG151101S11-2" (at 76.20 106.68 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "Schrune:CPG151101S11_2" (at 76.20 109.22 0) (hide yes)
+      (effects (font (size 1.27 1.27)))
+    )
+    (pin "1" (uuid 18e7c256-37e8-fd5b-b19e-22e91de5b53c))
+    (pin "2" (uuid 34208cbe-5492-8ef4-625a-fdcb3f9f78bd))
+    (instances
+      (project "Keyboard Left"
+        (path "/"
+          (reference "U32")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol (lib_id "SK6812MINI-E_C5149201") (at 279.40 101.60 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid c24b2271-d2b7-4911-7611-79399ed8b1ac)
+    (property "Reference" "LED30" (at 279.40 96.52 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "SK6812MINI-E" (at 279.40 106.68 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "Schrune:SK6812MINI_E" (at 279.40 109.22 0) (hide yes)
+      (effects (font (size 1.27 1.27)))
+    )
+    (pin "3" (uuid acc25331-b5b0-3468-a496-1703652ee2e2))
+    (pin "4" (uuid a071c413-3957-7e46-1f7b-41519378670b))
+    (pin "1" (uuid 849d309e-6c46-9ee1-b5e0-f4b50ca6349a))
+    (pin "2" (uuid 0c959cf9-bc22-2539-9e32-f4b5469e53b3))
+    (instances
+      (project "Keyboard Left"
+        (path "/"
+          (reference "LED30")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire (pts (xy 71.12 101.60) (xy 63.50 101.60))
+    (stroke (width 0) (type default))
+    (uuid 1bcfe34e-3743-cadf-41b4-2490cb949503)
+  )
+  (global_label "key32_switch_in" (shape input) (at 63.50 101.60 180)
+    (effects (font (size 1.27 1.27)))
+    (uuid 3e8296d2-e131-196b-eaaf-b18dfefcab30)
+  )
+  (wire (pts (xy 81.28 101.60) (xy 88.90 101.60))
+    (stroke (width 0) (type default))
+    (uuid b057305c-b41e-42ab-1089-dc6ee8da1809)
+  )
+  (global_label "GND" (shape input) (at 88.90 101.60 0)
+    (effects (font (size 1.27 1.27)))
+    (uuid 3d164bd0-3e5b-6262-ae78-a6d10980a091)
+  )
+  (wire (pts (xy 269.24 100.33) (xy 261.62 100.33))
+    (stroke (width 0) (type default))
+    (uuid 00fad8f9-9172-8523-a166-76c81458186d)
+  )
+  (global_label "GND" (shape input) (at 261.62 100.33 180)
+    (effects (font (size 1.27 1.27)))
+    (uuid 0a378179-df78-cb3c-e333-7112547aeb7f)
+  )
+  (wire (pts (xy 269.24 102.87) (xy 259.08 102.87))
+    (stroke (width 0) (type default))
+    (uuid e000c150-7989-8ab9-73a7-618a18acd1f7)
+  )
+  (global_label "key32_led_in" (shape input) (at 259.08 102.87 180)
+    (effects (font (size 1.27 1.27)))
+    (uuid d0962623-8382-6399-8fb4-3195d2e87862)
+  )
+  (wire (pts (xy 289.56 102.87) (xy 299.72 102.87))
+    (stroke (width 0) (type default))
+    (uuid 61db4420-0f7e-8c1b-0b13-a1dbcae4d04a)
+  )
+  (global_label "5V" (shape input) (at 299.72 102.87 0)
+    (effects (font (size 1.27 1.27)))
+    (uuid 825cd0b8-e7eb-ed2a-d5ea-3150d1199794)
+  )
+  (wire (pts (xy 289.56 100.33) (xy 297.18 100.33))
+    (stroke (width 0) (type default))
+    (uuid 26cf4dbd-e76f-34cb-3921-bfe0d12b8264)
+  )
+  (global_label "key33_led_in" (shape input) (at 297.18 100.33 0)
+    (effects (font (size 1.27 1.27)))
+    (uuid 91433caf-4860-524d-2d45-4ae804002dfe)
+  )
+  (sheet_instances
+    (path "/"
+      (page "1")
+    )
+  )
+)

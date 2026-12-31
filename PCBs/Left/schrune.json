@@ -1,5 +1,24 @@
 {
   "name": "Keyboard Left",
   "entry": "./keyboard-left.schrune",
-  "parts": []
+  "parts": [
+    {
+      "MPN": "CPG151101S11_2",
+      "LCSC": "C49352235"
+    },
+    {
+      "MPN": "SK6812MINI_E",
+      "LCSC": "C5149201"
+    },
+    {
+      "MPN": "P_74HC165D_653",
+      "LCSC": "C5613"
+    }
+  ],
+  "build": {
+    "bom": "./build/Keyboard Left.BOM.csv",
+    "kicadProject": "./build/Keyboard Left.kicad_pro",
+    "layout": "./build/Keyboard Left.kicad_pcb",
+    "schematic": "./build/Keyboard Left.kicad_sch"
+  }
 }

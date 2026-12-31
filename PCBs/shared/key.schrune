@@ -1,0 +1,19 @@
+@require("CPG151101S11_2");
+@require("SK6812MINI_E");
+
+module Key() {
+    rail power_5v;
+    power_5v.voltage = 5V;
+    net led_in;
+    net led_out;
+    net switch_in;
+
+    part mx = new CPG151101S11_2();
+    part led = new SK6812MINI_E();
+
+    power_5v.h ~ led.VDD;
+    power_5v.l ~ led.GND ~ mx[2];
+    switch_in ~ mx[1];
+    led_in ~ led.DIN;
+    led_out ~ led.DOUT;
+}

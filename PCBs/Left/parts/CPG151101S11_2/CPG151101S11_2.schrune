@@ -1,0 +1,17 @@
+part CPG151101S11_2 {
+    info: {
+        partNumber: "CPG151101S11-2",
+        manufacture: "HanElectricity(瀚源)",
+        footprint: "./CPG151101S11_2.kicad_mod",
+        package: "TH_L10.9-W5.9-CPG151101S11-2",
+        symbol: "./CPG151101S11_2.kicad_sym",
+        model: "./TH_L10.9-W5.9-CPG151101S11.step",
+        LCSC: "C49352235",
+        designatorPrefix: "U",
+    }
+
+    pins: [
+        1:1,
+        2:2,
+    ]
+}

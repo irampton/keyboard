@@ -1,0 +1,24 @@
+part MLD_TYPE_C_3_1_16PIN_L7_35 {
+    info: {
+        partNumber: "MLD-TYPE-C-3.1-16PIN-L7.35",
+        manufacture: "Minlenda(敏连达)",
+        footprint: "./MLD_TYPE_C_3_1_16PIN_L7_35.kicad_mod",
+        package: "TYPE-C-SMD_TYPE-C-3.1-16PIN",
+        symbol: "./MLD_TYPE_C_3_1_16PIN_L7_35.kicad_sym",
+        model: "./TYPE-C-SMD_TYPE-C-3.1-16PIN.step",
+        LCSC: "C52766457",
+        designatorPrefix: "USB",
+    }
+
+    pins: [
+        SHELL:1~2~3~4,
+        GND:A1B12~B1A12,
+        VBUS:A4B9~B4A9,
+        CC1:A5,
+        DP:A6~B6,
+        DN:A7~B7,
+        SBU1:A8,
+        CC2:B5,
+        SBU2:B8
+    ]
+}

@@ -1,5 +1,48 @@
 {
   "name": "Keyboard Control",
   "entry": "./keyboard-control.schrune",
-  "parts": []
+  "parts": [
+    {
+      "MPN": "CPG151101S11_2",
+      "LCSC": "C49352235"
+    },
+    {
+      "MPN": "SK6812MINI_E",
+      "LCSC": "C5149201"
+    },
+    {
+      "MPN": "P_74HC165D_653",
+      "LCSC": "C5613"
+    },
+    {
+      "MPN": "MLD_TYPE_C_3_1_16PIN_L7_35",
+      "LCSC": "C52766457"
+    },
+    {
+      "MPN": "RP2040",
+      "LCSC": "C2040"
+    },
+    {
+      "MPN": "W25Q128JVSIQ",
+      "LCSC": "C97521"
+    },
+    {
+      "MPN": "X322512MSB4SI",
+      "LCSC": "C9002"
+    },
+    {
+      "MPN": "TS_1088_AR02016",
+      "LCSC": "C720477"
+    },
+    {
+      "MPN": "P_74AHCT125S14_13",
+      "LCSC": "C842299"
+    }
+  ],
+  "build": {
+    "bom": "./build/Keyboard Control.BOM.csv",
+    "kicadProject": "./build/Keyboard Control.kicad_pro",
+    "layout": "./build/Keyboard Control.kicad_pcb",
+    "schematic": "./build/Keyboard Control.kicad_sch"
+  }
 }

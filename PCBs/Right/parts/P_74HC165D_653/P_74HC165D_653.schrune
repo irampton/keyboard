@@ -1,0 +1,31 @@
+part P_74HC165D_653 {
+    info: {
+        partNumber: "74HC165D,653",
+        manufacture: "Nexperia(安世)",
+        footprint: "./P_74HC165D_653.kicad_mod",
+        package: "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+        symbol: "./P_74HC165D_653.kicad_sym",
+        model: "./SOIC-16_L9.9-W3.9-H1.8-LS6.0-P1.27.step",
+        LCSC: "C5613",
+        designatorPrefix: "U",
+    }
+
+    pins: [
+        PL:1,
+        CP:2,
+        D4:3,
+        D5:4,
+        D6:5,
+        D7:6,
+        Q7:7,
+        GND:8,
+        Q7_9:9,
+        DS:10,
+        D0:11,
+        D1:12,
+        D2:13,
+        D3:14,
+        CE:15,
+        VCC:16,
+    ]
+}

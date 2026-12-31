@@ -1,5 +1,24 @@
 {
   "name": "Keyboard Right",
   "entry": "./keyboard-right.schrune",
-  "parts": []
+  "parts": [
+    {
+      "MPN": "CPG151101S11_2",
+      "LCSC": "C49352235"
+    },
+    {
+      "MPN": "SK6812MINI_E",
+      "LCSC": "C5149201"
+    },
+    {
+      "MPN": "P_74HC165D_653",
+      "LCSC": "C5613"
+    }
+  ],
+  "build": {
+    "bom": "./build/Keyboard Right.BOM.csv",
+    "kicadProject": "./build/Keyboard Right.kicad_pro",
+    "layout": "./build/Keyboard Right.kicad_pcb",
+    "schematic": "./build/Keyboard Right.kicad_sch"
+  }
 }

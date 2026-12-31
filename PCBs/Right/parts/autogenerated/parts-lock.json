@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "parts": [
+    {
+      "lcsc": "C15401",
+      "partName": "P_0603WAJ0103T5E",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAJ0103T5E",
+      "package": "0603",
+      "description": "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±5% 0603 Chip Resistor - Surface Mount ROHS",
+      "datasheetUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0603WAJ0103T5E_C15401.pdf",
+      "stock": 3580976,
+      "unitCost": 0.0015,
+      "isBasic": false,
+      "isPreferred": false,
+      "attributes": {
+        "Resistance": "10kΩ",
+        "Operating Temperature": "-55℃~+155℃",
+        "Power(Watts)": "100mW",
+        "Type": "Thick Film Resistor",
+        "Voltage-Supply(Max)": "75V",
+        "Tolerance": "±5%",
+        "Temperature Coefficient": "±100ppm/℃"
+      },
+      "comment": "10kΩ ±5% 100mW",
+      "value": "10kΩ",
+      "tolerance": "±5%",
+      "wattage": "100mW"
+    }
+  ],
+  "selectors": {
+    "R1": "C15401",
+    "R2": "C15401",
+    "R3": "C15401",
+    "R4": "C15401",
+    "R5": "C15401",
+    "R6": "C15401",
+    "R7": "C15401",
+    "R8": "C15401",
+    "R9": "C15401",
+    "R10": "C15401",
+    "R11": "C15401",
+    "R12": "C15401",
+    "R13": "C15401",
+    "R14": "C15401",
+    "R15": "C15401",
+    "R16": "C15401",
+    "R17": "C15401",
+    "R18": "C15401",
+    "R19": "C15401",
+    "R20": "C15401",
+    "R21": "C15401",
+    "R22": "C15401",
+    "R23": "C15401",
+    "R24": "C15401",
+    "R25": "C15401",
+    "R26": "C15401",
+    "R27": "C15401",
+    "R28": "C15401",
+    "R29": "C15401",
+    "R30": "C15401",
+    "R31": "C15401",
+    "R32": "C15401",
+    "R33": "C15401",
+    "R34": "C15401",
+    "R35": "C15401",
+    "R36": "C15401",
+    "R37": "C15401",
+    "R38": "C15401",
+    "R39": "C15401",
+    "R40": "C15401"
+  },
+  "selectionCache": {
+    "{\"type\":\"Resistor\",\"value\":\"10kOhm\",\"footprint\":\"0603\",\"voltage\":null,\"power\":null,\"tolerance\":null}": {
+      "lcsc": "C15401",
+      "partName": "P_0603WAJ0103T5E"
+    }
+  }
+}

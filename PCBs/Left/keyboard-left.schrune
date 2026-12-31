@@ -1,0 +1,32 @@
+@require({Scan, InputBank} from "../shared/scan.schrune");
+@require(Key from "../shared/key.schrune");
+
+module top() {
+    rail power_5v;
+    power_5v.voltage = 5V;
+    power_5v.h.name = "5V";
+    power_5v.l.name = "GND";
+    rail power_3v3;
+    power_3v3.voltage = 3.3V;
+    power_3v3.h.name = "3V3";
+    power_3v3.l ~ power_5v.l;
+
+    net led_in;
+    net led_out;
+
+    val keys = [];
+    for (let i = 0; i < 36; i++) {
+        // Give each module a unique scope so switch nets stay independent.
+        val name = "key" + String(i + 1).padStart(2, "0");
+        val key = __module(name, () => Key());
+        keys.push(key);
+        power_5v ~ (key.power_5v);
+        val data_in = i == 0 ? led_in : keys[i - 1].led_out;
+        (data_in) ~ (key.led_in);
+    }
+    (keys[keys.length - 1].led_out) ~ led_out;
+
+    // scan.clock, scan.latch (active low), scan.data_in and scan.data_out
+    mod scan = new Scan(keys);
+    power_3v3 ~ scan.power_3v3;
+}

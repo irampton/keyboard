@@ -1,0 +1,380 @@
+{
+  "version": 1,
+  "assignments": {
+    "U\u0000id:key01\u0000mx\u0000": [
+      "U1"
+    ],
+    "LED\u0000id:key01\u0000led\u0000": [
+      "LED1"
+    ],
+    "U\u0000id:key02\u0000mx\u0000": [
+      "U2"
+    ],
+    "LED\u0000id:key02\u0000led\u0000": [
+      "LED12"
+    ],
+    "U\u0000id:key03\u0000mx\u0000": [
+      "U3"
+    ],
+    "LED\u0000id:key03\u0000led\u0000": [
+      "LED23"
+    ],
+    "U\u0000id:key04\u0000mx\u0000": [
+      "U4"
+    ],
+    "LED\u0000id:key04\u0000led\u0000": [
+      "LED34"
+    ],
+    "U\u0000id:key05\u0000mx\u0000": [
+      "U5"
+    ],
+    "LED\u0000id:key05\u0000led\u0000": [
+      "LED40"
+    ],
+    "U\u0000id:key06\u0000mx\u0000": [
+      "U6"
+    ],
+    "LED\u0000id:key06\u0000led\u0000": [
+      "LED2"
+    ],
+    "U\u0000id:key07\u0000mx\u0000": [
+      "U7"
+    ],
+    "LED\u0000id:key07\u0000led\u0000": [
+      "LED3"
+    ],
+    "U\u0000id:key08\u0000mx\u0000": [
+      "U8"
+    ],
+    "LED\u0000id:key08\u0000led\u0000": [
+      "LED4"
+    ],
+    "U\u0000id:key09\u0000mx\u0000": [
+      "U9"
+    ],
+    "LED\u0000id:key09\u0000led\u0000": [
+      "LED5"
+    ],
+    "U\u0000id:key10\u0000mx\u0000": [
+      "U10"
+    ],
+    "LED\u0000id:key10\u0000led\u0000": [
+      "LED6"
+    ],
+    "U\u0000id:key11\u0000mx\u0000": [
+      "U11"
+    ],
+    "LED\u0000id:key11\u0000led\u0000": [
+      "LED7"
+    ],
+    "U\u0000id:key12\u0000mx\u0000": [
+      "U12"
+    ],
+    "LED\u0000id:key12\u0000led\u0000": [
+      "LED8"
+    ],
+    "U\u0000id:key13\u0000mx\u0000": [
+      "U13"
+    ],
+    "LED\u0000id:key13\u0000led\u0000": [
+      "LED9"
+    ],
+    "U\u0000id:key14\u0000mx\u0000": [
+      "U14"
+    ],
+    "LED\u0000id:key14\u0000led\u0000": [
+      "LED10"
+    ],
+    "U\u0000id:key15\u0000mx\u0000": [
+      "U15"
+    ],
+    "LED\u0000id:key15\u0000led\u0000": [
+      "LED11"
+    ],
+    "U\u0000id:key16\u0000mx\u0000": [
+      "U16"
+    ],
+    "LED\u0000id:key16\u0000led\u0000": [
+      "LED13"
+    ],
+    "U\u0000id:key17\u0000mx\u0000": [
+      "U17"
+    ],
+    "LED\u0000id:key17\u0000led\u0000": [
+      "LED14"
+    ],
+    "U\u0000id:key18\u0000mx\u0000": [
+      "U18"
+    ],
+    "LED\u0000id:key18\u0000led\u0000": [
+      "LED15"
+    ],
+    "U\u0000id:key19\u0000mx\u0000": [
+      "U19"
+    ],
+    "LED\u0000id:key19\u0000led\u0000": [
+      "LED16"
+    ],
+    "U\u0000id:key20\u0000mx\u0000": [
+      "U20"
+    ],
+    "LED\u0000id:key20\u0000led\u0000": [
+      "LED17"
+    ],
+    "U\u0000id:key21\u0000mx\u0000": [
+      "U21"
+    ],
+    "LED\u0000id:key21\u0000led\u0000": [
+      "LED18"
+    ],
+    "U\u0000id:key22\u0000mx\u0000": [
+      "U22"
+    ],
+    "LED\u0000id:key22\u0000led\u0000": [
+      "LED19"
+    ],
+    "U\u0000id:key23\u0000mx\u0000": [
+      "U23"
+    ],
+    "LED\u0000id:key23\u0000led\u0000": [
+      "LED20"
+    ],
+    "U\u0000id:key24\u0000mx\u0000": [
+      "U24"
+    ],
+    "LED\u0000id:key24\u0000led\u0000": [
+      "LED21"
+    ],
+    "U\u0000id:key25\u0000mx\u0000": [
+      "U25"
+    ],
+    "LED\u0000id:key25\u0000led\u0000": [
+      "LED22"
+    ],
+    "U\u0000id:key26\u0000mx\u0000": [
+      "U26"
+    ],
+    "LED\u0000id:key26\u0000led\u0000": [
+      "LED24"
+    ],
+    "U\u0000id:key27\u0000mx\u0000": [
+      "U27"
+    ],
+    "LED\u0000id:key27\u0000led\u0000": [
+      "LED25"
+    ],
+    "U\u0000id:key28\u0000mx\u0000": [
+      "U28"
+    ],
+    "LED\u0000id:key28\u0000led\u0000": [
+      "LED26"
+    ],
+    "U\u0000id:key29\u0000mx\u0000": [
+      "U29"
+    ],
+    "LED\u0000id:key29\u0000led\u0000": [
+      "LED27"
+    ],
+    "U\u0000id:key30\u0000mx\u0000": [
+      "U30"
+    ],
+    "LED\u0000id:key30\u0000led\u0000": [
+      "LED28"
+    ],
+    "U\u0000id:key31\u0000mx\u0000": [
+      "U31"
+    ],
+    "LED\u0000id:key31\u0000led\u0000": [
+      "LED29"
+    ],
+    "U\u0000id:key32\u0000mx\u0000": [
+      "U32"
+    ],
+    "LED\u0000id:key32\u0000led\u0000": [
+      "LED30"
+    ],
+    "U\u0000id:key33\u0000mx\u0000": [
+      "U33"
+    ],
+    "LED\u0000id:key33\u0000led\u0000": [
+      "LED31"
+    ],
+    "U\u0000id:key34\u0000mx\u0000": [
+      "U34"
+    ],
+    "LED\u0000id:key34\u0000led\u0000": [
+      "LED32"
+    ],
+    "U\u0000id:key35\u0000mx\u0000": [
+      "U35"
+    ],
+    "LED\u0000id:key35\u0000led\u0000": [
+      "LED33"
+    ],
+    "U\u0000id:key36\u0000mx\u0000": [
+      "U36"
+    ],
+    "LED\u0000id:key36\u0000led\u0000": [
+      "LED35"
+    ],
+    "U\u0000id:key37\u0000mx\u0000": [
+      "U37"
+    ],
+    "LED\u0000id:key37\u0000led\u0000": [
+      "LED36"
+    ],
+    "U\u0000id:key38\u0000mx\u0000": [
+      "U38"
+    ],
+    "LED\u0000id:key38\u0000led\u0000": [
+      "LED37"
+    ],
+    "U\u0000id:key39\u0000mx\u0000": [
+      "U39"
+    ],
+    "LED\u0000id:key39\u0000led\u0000": [
+      "LED38"
+    ],
+    "U\u0000id:key40\u0000mx\u0000": [
+      "U40"
+    ],
+    "LED\u0000id:key40\u0000led\u0000": [
+      "LED39"
+    ],
+    "U\u0000id:scan.bank0\u0000shift\u0000": [
+      "U43"
+    ],
+    "R\u0000id:scan.bank0\u0000pullups\u00000": [
+      "R1"
+    ],
+    "R\u0000id:scan.bank0\u0000pullups\u00001": [
+      "R2"
+    ],
+    "R\u0000id:scan.bank0\u0000pullups\u00002": [
+      "R3"
+    ],
+    "R\u0000id:scan.bank0\u0000pullups\u00003": [
+      "R4"
+    ],
+    "R\u0000id:scan.bank0\u0000pullups\u00004": [
+      "R5"
+    ],
+    "R\u0000id:scan.bank0\u0000pullups\u00005": [
+      "R6"
+    ],
+    "R\u0000id:scan.bank0\u0000pullups\u00006": [
+      "R7"
+    ],
+    "R\u0000id:scan.bank0\u0000pullups\u00007": [
+      "R8"
+    ],
+    "U\u0000id:scan.bank1\u0000shift\u0000": [
+      "U44"
+    ],
+    "R\u0000id:scan.bank1\u0000pullups\u00000": [
+      "R9"
+    ],
+    "R\u0000id:scan.bank1\u0000pullups\u00001": [
+      "R10"
+    ],
+    "R\u0000id:scan.bank1\u0000pullups\u00002": [
+      "R11"
+    ],
+    "R\u0000id:scan.bank1\u0000pullups\u00003": [
+      "R12"
+    ],
+    "R\u0000id:scan.bank1\u0000pullups\u00004": [
+      "R13"
+    ],
+    "R\u0000id:scan.bank1\u0000pullups\u00005": [
+      "R14"
+    ],
+    "R\u0000id:scan.bank1\u0000pullups\u00006": [
+      "R15"
+    ],
+    "R\u0000id:scan.bank1\u0000pullups\u00007": [
+      "R16"
+    ],
+    "U\u0000id:scan.bank2\u0000shift\u0000": [
+      "U45"
+    ],
+    "R\u0000id:scan.bank2\u0000pullups\u00000": [
+      "R17"
+    ],
+    "R\u0000id:scan.bank2\u0000pullups\u00001": [
+      "R18"
+    ],
+    "R\u0000id:scan.bank2\u0000pullups\u00002": [
+      "R19"
+    ],
+    "R\u0000id:scan.bank2\u0000pullups\u00003": [
+      "R20"
+    ],
+    "R\u0000id:scan.bank2\u0000pullups\u00004": [
+      "R21"
+    ],
+    "R\u0000id:scan.bank2\u0000pullups\u00005": [
+      "R22"
+    ],
+    "R\u0000id:scan.bank2\u0000pullups\u00006": [
+      "R23"
+    ],
+    "R\u0000id:scan.bank2\u0000pullups\u00007": [
+      "R24"
+    ],
+    "U\u0000id:scan.bank3\u0000shift\u0000": [
+      "U41"
+    ],
+    "R\u0000id:scan.bank3\u0000pullups\u00000": [
+      "R25"
+    ],
+    "R\u0000id:scan.bank3\u0000pullups\u00001": [
+      "R26"
+    ],
+    "R\u0000id:scan.bank3\u0000pullups\u00002": [
+      "R27"
+    ],
+    "R\u0000id:scan.bank3\u0000pullups\u00003": [
+      "R28"
+    ],
+    "R\u0000id:scan.bank3\u0000pullups\u00004": [
+      "R29"
+    ],
+    "R\u0000id:scan.bank3\u0000pullups\u00005": [
+      "R30"
+    ],
+    "R\u0000id:scan.bank3\u0000pullups\u00006": [
+      "R31"
+    ],
+    "R\u0000id:scan.bank3\u0000pullups\u00007": [
+      "R32"
+    ],
+    "U\u0000id:scan.bank4\u0000shift\u0000": [
+      "U42"
+    ],
+    "R\u0000id:scan.bank4\u0000pullups\u00000": [
+      "R33"
+    ],
+    "R\u0000id:scan.bank4\u0000pullups\u00001": [
+      "R34"
+    ],
+    "R\u0000id:scan.bank4\u0000pullups\u00002": [
+      "R35"
+    ],
+    "R\u0000id:scan.bank4\u0000pullups\u00003": [
+      "R36"
+    ],
+    "R\u0000id:scan.bank4\u0000pullups\u00004": [
+      "R37"
+    ],
+    "R\u0000id:scan.bank4\u0000pullups\u00005": [
+      "R38"
+    ],
+    "R\u0000id:scan.bank4\u0000pullups\u00006": [
+      "R39"
+    ],
+    "R\u0000id:scan.bank4\u0000pullups\u00007": [
+      "R40"
+    ]
+  }
+}

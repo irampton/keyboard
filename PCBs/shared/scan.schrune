@@ -1,0 +1,47 @@
+@require("P_74HC165D_653");
+
+module InputBank(val keys, val offset) {
+    rail power_3v3;
+    net clock;
+    net latch;
+    net data_in;
+    net data_out;
+
+    part shift = new P_74HC165D_653();
+    power_3v3.h ~ shift.VCC;
+    power_3v3.l ~ shift.GND ~ shift.CE;
+    clock ~ shift.CP;
+    latch ~ shift.PL;
+    data_in ~ shift.DS;
+    // Pin 9 is non-inverting. Leave complementary pin 7 open.
+    shift.Q7_9 ~ data_out;
+
+    part[8] pullups = new Resistor(value = "10kOhm", footprint = "0603");
+    for (let bit = 0; bit < 8; bit++) {
+        power_3v3.h ~ pullups[bit][0];
+        pullups[bit][1] ~ shift["D" + bit];
+        if (offset + bit < keys.length) {
+            (keys[offset + bit].switch_in) ~ shift["D" + bit];
+        }
+    }
+}
+
+module Scan(val keys) {
+    rail power_3v3;
+    net clock;
+    net latch;
+    net data_in;
+    net data_out;
+
+    val banks = [];
+    for (let i = 0; i * 8 < keys.length; i++) {
+        val bank = __module("bank" + i, () => InputBank(keys, i * 8));
+        banks.push(bank);
+        power_3v3 ~ (bank.power_3v3);
+        (bank.clock) ~ clock;
+        (bank.latch) ~ latch;
+        val serial = i == 0 ? data_in : banks[i - 1].data_out;
+        (bank.data_in) ~ (serial);
+    }
+    (banks[banks.length - 1].data_out) ~ data_out;
+}
